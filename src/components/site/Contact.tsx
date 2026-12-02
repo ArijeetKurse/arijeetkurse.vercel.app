@@ -1,12 +1,11 @@
 import { useState } from 'react';
 import { Github, Linkedin, Twitter, Mail, Send, Instagram } from 'lucide-react';
-import { profile, faqs } from '@/lib/data';
+import { profile } from '@/lib/data';
 import { SectionHeading, FadeIn } from './Section';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
 import { Label } from '@/components/ui/label';
-import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 
 export function Contact() {
   const [name, setName] = useState('');
@@ -126,26 +125,6 @@ export function Contact() {
             </form>
           </FadeIn>
         </div>
-
-        {/* Quick Answers for AEO / AIO / direct visitor clarity */}
-        <FadeIn delay={0.15} className="mt-16">
-          <div className="rounded-lg border border-border bg-card/70 p-6">
-            <p className="font-mono text-xs text-primary mb-2">{'//'} quick_answers — overview &amp; FAQ</p>
-            <h3 className="font-mono text-lg font-bold text-foreground mb-4">Frequently Asked Questions</h3>
-            <Accordion type="single" collapsible className="w-full">
-              {faqs.map((item, idx) => (
-                <AccordionItem key={item.question} value={`faq-${idx}`} className="border-border/60">
-                  <AccordionTrigger className="font-mono text-left text-sm hover:no-underline hover:text-primary">
-                    {item.question}
-                  </AccordionTrigger>
-                  <AccordionContent className="text-sm text-muted-foreground leading-relaxed">
-                    {item.answer}
-                  </AccordionContent>
-                </AccordionItem>
-              ))}
-            </Accordion>
-          </div>
-        </FadeIn>
       </div>
 
       <footer className="mt-20 border-t border-border/60 py-8">
