@@ -1,0 +1,38 @@
+# Arijeet Kurse
+
+> AI security researcher, Python developer, and third-year B.Tech Computer Science student at Vishwakarma University, Pune, India. Focused on AI security, evaluation & auditing of AI systems, Linux security tooling, and technical AI governance.
+
+- **Email**: [arijeetkurse@gmail.com](mailto:arijeetkurse@gmail.com)
+- **GitHub**: [https://github.com/ArijeetKurse](https://github.com/ArijeetKurse) (14 public repositories)
+- **LinkedIn**: [https://www.linkedin.com/in/arijeet-kurse-59675b328/](https://www.linkedin.com/in/arijeet-kurse-59675b328/)
+- **X (Twitter)**: [https://x.com/AKurse0832](https://x.com/AKurse0832)
+- **Instagram**: [https://www.instagram.com/arijeet_kurse/](https://www.instagram.com/arijeet_kurse/)
+- **Location**: Pune, India
+
+## Research
+
+- **Paper**: *AI-Based Phishing Website Detection System: Technical Foundations and Intellectual Property Protection in India* (6 pages, IEEE format, first author; co-authors: Aman Sharma, Vaishanavi Baheti, Zainulabeddin Syed).
+- **Framework**: Evidence–Exposure–Intervention (EEI) gated four-stage pipeline (Passive URL check → Reputation query → Isolated retrieval → Model / review) with Allow / Warn / Analyst review outcomes.
+- **Scope note**: Conceptual study; no detector was implemented and no empirical performance was measured.
+- **Legal analysis**: Indian Patents Act s.3(k) with the 2025 CRI Guidelines, copyright, trade marks, DPDP Act 2023, and CERT-In obligations.
+
+## Featured Open-Source Projects
+
+- [SecureFS](https://github.com/ArijeetKurse/SecureFS): Encrypted file vault and native PySide6 Linux desktop app with AES-256-GCM encryption, PBKDF2-HMAC-SHA256 (600,000 rounds), 3-pass shredding, append-only audit log, and pytest tamper detection.
+- [ORACLE](https://github.com/ArijeetKurse/Oracle-): Local-first Linux security monitor and investigation dashboard using `psutil`, explainable local heuristics, SQLite history, and optional AI-assisted case analysis.
+- [PRiority AI](https://github.com/ArijeetKurse/PRiority-AI): FastAPI + TypeScript MVP that ranks public GitHub pull requests for human review using deterministic triage signals and optional LLM + Graphify context.
+- [RMSystem](https://github.com/ArijeetKurse/RMSystem): Desktop Restaurant POS & Inventory Management System in Python, Tkinter, and MySQL.
+- [Recipe_Analyser](https://github.com/ArijeetKurse/Recipe_Analyser): Compiler front-end (`lexer.py`, `parser.py`) for a custom Recipe Specification Language (RSL) DSL.
+- [FictionForge](https://github.com/ArijeetKurse/FictionForge): AI comic story generator desktop app using CustomTkinter, LangChain, and Groq.
+
+## Highlighted Certifications
+
+- [Java Fundamentals — Oracle Academy](/oracle_java.pdf) (Mar 2026)
+- [Power BI — For Business Applications (20-hr) — Microsoft Elevate & Philanthropies · FICE](/ArijeetKursePowerbi.pdf) (Apr 2026)
+- [Gemini Certified Student (University) — Google for Education](/Gemini_Certificate_Student.pdf) (Aug 2026)
+- [IBM Full Stack Software Developer (15-Course Professional Certificate) — IBM Skills Network · Coursera](/Coursera_IBM_Certificate.pdf) (Nov 2026)
+
+## Extended Context
+
+- [Full portfolio knowledge base](/llms-full.txt): Complete list of all 14 GitHub repositories, 12 certifications, skills, and FAQ answers.
+

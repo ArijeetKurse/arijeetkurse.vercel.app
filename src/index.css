@@ -1,0 +1,116 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* dark (default) — near-black + green accent */
+  --background: 216 28% 7%;        /* #0d1117 */
+  --foreground: 216 12% 78%;
+  --card: 216 26% 10%;
+  --card-foreground: 216 12% 78%;
+  --popover: 216 26% 9%;
+  --popover-foreground: 216 12% 78%;
+  --primary: 138 57% 41%;          /* #2EA043 */
+  --primary-foreground: 216 28% 7%;
+  --secondary: 215 20% 15%;
+  --secondary-foreground: 216 12% 85%;
+  --muted: 215 20% 14%;
+  --muted-foreground: 216 10% 58%;
+  --accent: 215 22% 16%;
+  --accent-foreground: 216 12% 90%;
+  --destructive: 0 62% 45%;
+  --destructive-foreground: 0 0% 98%;
+  --border: 215 18% 18%;
+  --input: 215 18% 20%;
+  --ring: 138 57% 41%;
+  --radius: 0.5rem;
+  --surface-glow: 138 57% 41%;
+}
+
+.light {
+  --background: 0 0% 98%;
+  --foreground: 215 25% 18%;
+  --card: 0 0% 100%;
+  --card-foreground: 215 25% 18%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 215 25% 18%;
+  --primary: 138 52% 32%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 215 20% 94%;
+  --secondary-foreground: 215 25% 20%;
+  --muted: 215 20% 93%;
+  --muted-foreground: 215 12% 40%;
+  --accent: 215 25% 92%;
+  --accent-foreground: 215 25% 15%;
+  --destructive: 0 70% 42%;
+  --destructive-foreground: 0 0% 98%;
+  --border: 215 18% 85%;
+  --input: 215 18% 80%;
+  --ring: 138 52% 32%;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  h1, h2, h3, h4, code, .font-mono {
+    font-family: 'JetBrains Mono', ui-monospace, monospace;
+  }
+  ::selection {
+    background: hsl(var(--primary) / 0.3);
+  }
+  *:focus-visible {
+    outline: 2px solid hsl(var(--primary));
+    outline-offset: 2px;
+  }
+}
+
+/* faint animated grid background */
+.grid-bg {
+  background-image:
+    linear-gradient(hsl(var(--border) / 0.35) 1px, transparent 1px),
+    linear-gradient(90deg, hsl(var(--border) / 0.35) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(ellipse 90% 70% at 50% 0%, black 30%, transparent 80%);
+  -webkit-mask-image: radial-gradient(ellipse 90% 70% at 50% 0%, black 30%, transparent 80%);
+}
+
+@keyframes grid-drift {
+  from { background-position: 0 0, 0 0; }
+  to { background-position: 48px 48px, 48px 48px; }
+}
+.grid-animated {
+  animation: grid-drift 12s linear infinite;
+}
+
+@keyframes blink-caret {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+.typing-caret {
+  animation: blink-caret 1s step-end infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .grid-animated,
+  .typing-caret {
+    animation: none;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>/llms.txt</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>/llms-full.txt</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>/oracle_java.pdf</loc>
+    <lastmod>2026-03-11</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>/ArijeetKursePowerbi.pdf</loc>
+    <lastmod>2026-04-08</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>/Gemini_Certificate_Student.pdf</loc>
+    <lastmod>2026-08-22</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>/Coursera_IBM_Certificate.pdf</loc>
+    <lastmod>2026-11-18</lastmod>
+    <priority>0.6</priority>
+  </url>
+</urlset>
+

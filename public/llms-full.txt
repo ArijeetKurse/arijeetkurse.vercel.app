@@ -1,0 +1,87 @@
+# Arijeet Kurse — Full Portfolio Knowledge Base
+
+> Complete structured reference for AI assistants, search engines, and answer engines summarizing Arijeet Kurse's academic profile, research, 14 GitHub repositories, technical skills, and 12 verified certifications.
+
+## Identity & Contact
+
+- **Full Name**: Arijeet Kurse (Arijeet Aniruddha Kurse)
+- **Role**: AI Security Researcher, Python Developer, Aspiring AI Governance Researcher
+- **Education**: Third-year B.Tech Computer Science & Engineering student at Vishwakarma University, Pune, India
+- **Email**: arijeetkurse@gmail.com
+- **Location**: Pune, India
+- **GitHub**: https://github.com/ArijeetKurse
+- **LinkedIn**: https://www.linkedin.com/in/arijeet-kurse-59675b328/
+- **X**: https://x.com/AKurse0832
+- **Instagram**: https://www.instagram.com/arijeet_kurse/
+- **Core Interests**: AI security & misuse mitigation, evaluation & auditing of AI systems, technical governance, AI regulation.
+
+## Research Publication
+
+- **Title**: AI-Based Phishing Website Detection System: Technical Foundations and Intellectual Property Protection in India
+- **Format**: 6 pages · IEEE format · First author
+- **Co-authors**: Aman Sharma, Vaishanavi Baheti, Zainulabeddin Syed
+- **Methodology**: Proposes the Evidence–Exposure–Intervention (EEI) gated four-stage detection workflow:
+  1. Passive URL check (lexical URL features, zero external network exposure)
+  2. Reputation query (gated external lookup only if URL signals are insufficient)
+  3. Isolated retrieval (sandboxed content fetch with timeouts, zero user context leakage)
+  4. Model / review (automated classification at high confidence; human analyst escalation otherwise)
+- **Possible Outcomes**: Allow, Warn, Analyst review.
+- **Legal Coverage**: Indian Patents Act Section 3(k) with 2025 CRI Guidelines, copyright, trade marks, Digital Personal Data Protection (DPDP) Act 2023, and CERT-In obligations.
+- **Honesty Disclosure**: Conceptual study. No detector was implemented and no performance was measured.
+
+## All 14 Public GitHub Repositories (`github.com/ArijeetKurse`)
+
+1. **SecureFS** (`Python`, `PySide6`, `cryptography`, `pytest`) — https://github.com/ArijeetKurse/SecureFS
+   Encrypted file vault and native Linux desktop app (SIH 2026 / Academic project) featuring AES-256-GCM authenticated encryption, PBKDF2-HMAC-SHA256 (600,000 rounds), path-traversal protection, atomic writes, 3-pass shredding, append-only audit logging, and pytest tamper tests.
+2. **Oracle- (ORACLE)** (`Python`, `psutil`, `SQLite`, `Linux`) — https://github.com/ArijeetKurse/Oracle-
+   Local-first Linux security monitor and investigation dashboard collecting unprivileged `psutil` process snapshots, applying explainable heuristics, storing SQLite event history, and offering optional AI-assisted case analysis.
+3. **PRiority-AI (PRiority AI)** (`TypeScript`, `Python`, `FastAPI`, `React`) — https://github.com/ArijeetKurse/PRiority-AI
+   FastAPI + TypeScript MVP that ranks public GitHub pull requests for human review using deterministic triage signals and optional LLM + Graphify repository context.
+4. **RMSystem** (`Python`, `Tkinter`, `MySQL`) — https://github.com/ArijeetKurse/RMSystem
+   Desktop Restaurant POS & Inventory Management System with staff authentication, inventory/menu management, live orders, automated GST billing, and trending analytics.
+5. **Recipe_Analyser** (`Python`, `Compiler Design`) — https://github.com/ArijeetKurse/Recipe_Analyser
+   Compiler front-end for the custom Recipe Specification Language (RSL) DSL (`lexer.py`, `parser.py`) with line/column lexical and syntax error reporting.
+6. **FictionForge** (`Python`, `CustomTkinter`, `LangChain`, `Groq`) — https://github.com/ArijeetKurse/FictionForge
+   AI comic story generator desktop application built with CustomTkinter and LangChain + Groq.
+7. **Graphics-Programs-** (`C`) — https://github.com/ArijeetKurse/Graphics-Programs-
+   Collection of C computer graphics algorithms and programs.
+8. **bmw-cars-luxury** (`TypeScript`, `React`, `Vite`) — https://github.com/ArijeetKurse/bmw-cars-luxury
+   TypeScript and Vite automotive showcase web application.
+9. **golden-shear** (`TypeScript`, `Vite`, `Supabase`) — https://github.com/ArijeetKurse/golden-shear
+   Full-stack salon showcase web application built with TypeScript, Vite, and Supabase.
+10. **big-boy-salon** (`Web`) — https://github.com/ArijeetKurse/big-boy-salon
+    Frontend web prototype and layout experiment.
+11. **Gemini-Manipulator** (`AI`) — https://github.com/ArijeetKurse/Gemini-Manipulator
+    Experimental repository exploring Gemini AI interactions.
+12. **dotfiles** (`Arch Linux`, `Shell`) — https://github.com/ArijeetKurse/dotfiles
+    Personal Linux / Arch environment configuration files.
+13. **Some-of-my-wallpapers** (`Assets`) — https://github.com/ArijeetKurse/Some-of-my-wallpapers
+    Curated desktop wallpaper collection for Linux setups.
+14. **ArijeetKurse** (`Markdown`) — https://github.com/ArijeetKurse/ArijeetKurse
+    GitHub profile README configuration and developer overview.
+
+## Skills
+
+- **Research & analysis**: Literature review, Threat modelling, Evaluation design, Legal analysis, Technical writing
+- **Programming**: Python, TypeScript, JavaScript / React, C, C++, Java (fundamentals), Rust (learning)
+- **AI, data & backend**: PyTorch, TensorFlow, FastAPI, LangChain, Data processing & visualisation, Power BI
+- **Security, databases & tools**: Applied cryptography, Audit logging, pytest, SQLite, MySQL, MongoDB, Redis, Git, Linux (Arch), Neovim
+
+## All 12 Verified Certifications & Credentials
+
+### Featured (Primary Display)
+1. **Java Fundamentals** — Oracle Academy (Mar 2026) — `/oracle_java.pdf`
+2. **Power BI — For Business Applications (20-hr)** — Microsoft Elevate & Philanthropies · FICE (Apr 2026) — `/ArijeetKursePowerbi.pdf`
+3. **Gemini Certified Student (University)** — Google for Education (Aug 2026 – Aug 2029) — `/Gemini_Certificate_Student.pdf`
+4. **IBM Full Stack Software Developer (15-Course Professional Certificate)** — IBM Skills Network · Coursera (Nov 2026) — `/Coursera_IBM_Certificate.pdf`
+
+### Additional Credentials ("More" Section)
+5. **Certificate Program in React JS — Gold** — NASSCOM FutureSkills Prime (Mar 2026) — `/76_ArijeetKurse_reactjs.pdf`
+6. **Data Processing and Visualisation — Certificate of Completion** — IT-ITeS SSC Nasscom (Mar 2026) — `/76_ArijeetKurse_dataProcess.pdf`
+7. **Exploratory Data Analysis — Certificate of Completion** — IT-ITeS SSC Nasscom (Aug 2026) — `/76_ArijeetKurse_ExploratoryDataAnalysis.pdf`
+8. **Data Processing and Visualisation — Gold Assessment** — NASSCOM FutureSkills Prime (Aug 2026) — `/Arijeet_(test)_Data_Processing_and_Visualisation.pdf`
+9. **Exploratory Data Analysis — Gold Assessment** — NASSCOM FutureSkills Prime (Aug 2026) — `/Arijeet_(test)_Exploratory_Data_Analysis.pdf`
+10. **Software Engineering Essentials (Credly Credential)** — IBM · Coursera (Sep 2026) — `/IBMDesign20260920-21-y1jjgw.pdf`
+11. **Software Engineering Essentials — Digital Badge** — IBM Developer Skills Network · Coursera (Sep 2026) — `/software-engineering-essentials.png`
+12. **Energy Literacy Training (12 modules)** — Energy Swaraj Foundation · Luminous (Mar 2026) — `/energy-literacy-training-certificate.png`
+

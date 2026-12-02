@@ -1,0 +1,17 @@
+{
+  "name": "Arijeet Kurse — AI Security Researcher & Developer",
+  "short_name": "Arijeet Kurse",
+  "description": "Portfolio of Arijeet Kurse: AI security research, Python & TypeScript security tooling, 14 GitHub repositories, and verified credentials.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0d1117",
+  "theme_color": "#2EA043",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
+

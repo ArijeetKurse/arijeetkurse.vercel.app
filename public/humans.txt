@@ -1,0 +1,14 @@
+/* TEAM */
+Author: Arijeet Kurse
+Role: AI Security Researcher & Python Developer
+Location: Pune, India
+GitHub: https://github.com/ArijeetKurse
+LinkedIn: https://www.linkedin.com/in/arijeet-kurse-59675b328/
+X: https://x.com/AKurse0832
+Contact: arijeetkurse@gmail.com
+
+/* SITE */
+Last update: 2026-12-02
+Standards: HTML5, CSS3, TypeScript, Schema.org JSON-LD, llms.txt
+Stack: React, Vite, Tailwind CSS, Framer Motion
+
