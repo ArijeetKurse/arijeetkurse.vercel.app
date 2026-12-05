@@ -1,6 +1,6 @@
 import { useRef, useState } from 'react';
 import { motion, AnimatePresence, useReducedMotion, useScroll, useSpring } from 'framer-motion';
-import { ArrowRight, AlertTriangle, FileText, Download, Eye, ShieldCheck, UserCheck } from 'lucide-react';
+import { ArrowRight, Info, FileText, Download, Eye, ShieldCheck, UserCheck } from 'lucide-react';
 import { paper } from '@/lib/data';
 import { EDITORIAL_EASE } from '@/lib/motion';
 import { SectionHeading, FadeIn, StaggerContainer, StaggerItem } from './Section';
@@ -52,9 +52,9 @@ export function Research({ onOpenPaper }: { onOpenPaper: () => void }) {
               <h3 className="font-mono text-lg sm:text-2xl font-bold leading-snug text-foreground">{paper.title}</h3>
               <p className="mt-4 text-muted-foreground leading-relaxed">{paper.summary}</p>
 
-              <div className="mt-5 rounded-md border border-amber-500/40 bg-amber-500/10 px-4 py-3 flex items-start gap-3">
-                <AlertTriangle className="h-4 w-4 mt-0.5 shrink-0 text-amber-500" />
-                <p className="text-sm text-amber-600 dark:text-amber-400">{paper.honesty}</p>
+              <div className="mt-5 rounded-md border border-border bg-secondary/40 px-4 py-3 flex items-start gap-3">
+                <Info className="h-4 w-4 mt-0.5 shrink-0 text-muted-foreground" />
+                <p className="text-sm text-muted-foreground">{paper.honesty}</p>
               </div>
 
               <div className="mt-6 flex flex-wrap gap-3">
